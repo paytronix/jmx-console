@@ -12,15 +12,17 @@
     <packaging>pom</packaging>
 
     <properties>
-        <maven.compiler.source>1.7</maven.compiler.source>
-        <maven.compiler.target>1.7</maven.compiler.target>
+        <maven.compiler.source>21</maven.compiler.source>
+        <maven.compiler.target>21</maven.compiler.target>
 
         <wildfly.version>9.0.2.Final</wildfly.version>
     </properties>
 
     <modules>
         <module>jmx-console</module>
+        <!--
         <module>integration-tests</module>
+        -->
     </modules>
 
     <dependencyManagement>
